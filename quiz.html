@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Kayl's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz: How Well Do You Know Kayl?</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="program.html">My Program</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form id="quizForm">
+            <div class="question">
+                <p>1. What is Kayl's program?</p>
+                <label><input type="radio" name="q1" value="BSIT"> Bachelor of Science in Information Technology</label><br>
+                <label><input type="radio" name="q1" value="BSCS"> Bachelor of Science in Computer Science</label><br>
+                <label><input type="radio" name="q1" value="BSE"> Bachelor of Science in Engineering</label>
+            </div>
+
+            <div class="question">
+                <p>2. Where does Kayl study?</p>
+                <label><input type="radio" name="q2" value="NEU"> New Era University</label><br>
+                <label><input type="radio" name="q2" value="UP"> University of the Philippines</label><br>
+                <label><input type="radio" name="q2" value="ADMU"> Ateneo de Manila University</label>
+            </div>
+
+            <div class="question">
+                <p>3. What is Kayl's main hobby?</p>
+                <label><input type="radio" name="q3" value="Social Media"> Surfing social media</label><br>
+                <label><input type="radio" name="q3" value="Photography"> Photography</label><br>
+                <label><input type="radio" name="q3" value="Movies"> Watching Sci-Fi movies</label>
+            </div>
+
+            <div class="question">
+                <p>4. What city is Kayl from?</p>
+                <label><input type="radio" name="q4" value="QC"> Quezon City</label><br>
+                <label><input type="radio" name="q4" value="Caloocan"> Caloocan City</label><br>
+                <label><input type="radio" name="q4" value="Makati"> Makati City</label>
+            </div>
+
+            <div class="question">
+                <p>5. What is Kayl's goal for the future?</p>
+                <label><input type="radio" name="q5" value="Tech"> Contributing to the world of technology</label><br>
+                <label><input type="radio" name="q5" value="Art"> Becoming an artist</label><br>
+                <label><input type="radio" name="q5" value="Engineer"> Becoming a civil engineer</label>
+            </div>
+
+            <div class="question">
+                <p>6. What does Kayl enjoy doing in their program?</p>
+                <label><input type="radio" name="q6" value="Hands-on"> Hands-on experience</label><br>
+                <label><input type="radio" name="q6" value="Theory"> Theoretical knowledge</label><br>
+                <label><input type="radio" name="q6" value="Networking"> Networking with classmates</label>
+            </div>
+
+            <div class="question">
+                <p>7. What motivates Kayl in their program?</p>
+                <label><input type="radio" name="q7" value="Challenge"> Overcoming challenges</label><br>
+                <label><input type="radio" name="q7" value="Creativity"> Being creative</label><br>
+                <label><input type="radio" name="q7" value="Passion"> Passion for technology</label>
+            </div>
+
+            <div class="question">
+                <p>8. What does Kayl want to work on in the future?</p>
+                <label><input type="radio" name="q8" value="AI"> Artificial Intelligence</label><br>
+                <label><input type="radio" name="q8" value="Apps"> Creating mobile apps</label><br>
+                <label><input type="radio" name="q8" value="Web"> Web development</label>
+            </div>
+
+            <div class="question">
+                <p>9. What is Kayl's favorite thing about their program?</p>
+                <label><input type="radio" name="q9" value="Learning"> Learning new things</label><br>
+                <label><input type="radio" name="q9" value="Projects"> Working on projects</label><br>
+                <label><input type="radio" name="q9" value="Coding"> Writing code</label>
+            </div>
+
+            <div class="question">
+                <p>10. Where is Kayl's university located?</p>
+                <label><input type="radio" name="q10" value="Caloocan"> Caloocan City</label><br>
+                <label><input type="radio" name="q10" value="Quezon"> Quezon City</label><br>
+                <label><input type="radio" name="q10" value="Manila"> Manila City</label>
+            </div>
+
+            <button type="button" onclick="submitQuiz()">Submit</button>
+        </form>
+
+        <div id="result" style="display: none;">
+            <h3>Your Score:</h3>
+            <p id="score"></p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
